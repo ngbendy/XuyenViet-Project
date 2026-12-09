@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/images/logo/logo_side.png" alt="Logo Xuyên Việt Tourist" width="480">
+  <img src="public/images/logo/logo_side.png" alt="Logo Xuyên Việt Tourist" width="280">
 </p>
 
 <h1 align="center">Xuyên Việt Tourist</h1>
