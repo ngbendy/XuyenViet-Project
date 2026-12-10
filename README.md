@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="public/images/logo/logo_side_readme.svg" alt="Logo Xuyên Việt Tourist" width="440">
-</p>
+![XUYENVIET-PROJECT](./XuyenViet-Project/public/images/logo_side.png)
 
 <h1 align="center">Xuyên Việt Tourist</h1>
 
@@ -139,28 +137,6 @@ Phiên bản PHP/MySQL cụ thể sẽ được cập nhật khi nhóm chốt m�
 
 2. Khởi động **Apache** trong XAMPP Control Panel.
 3. Truy cập [http://localhost/XuyenViet-Project/](http://localhost/XuyenViet-Project/).
-
-**Kết quả ở phiên bản hiện tại:** trang chưa có nội dung vì `index.php` đang trống. Các bước trên chỉ chuẩn bị mã nguồn và web server; chưa thể chạy thử luồng tìm kiếm hoặc đặt tour.
-
-### Khi backend và database được bổ sung
-
-- Khởi động MySQL và import schema/dữ liệu mẫu do nhóm bàn giao. Repository hiện chưa có tệp `.sql`.
-- Thiết lập kết nối PDO theo cấu hình mẫu của dự án khi được bổ sung trong `config/`.
-- Bật `mod_rewrite` và cấu hình Apache cho phép áp dụng `.htaccess` khi router được triển khai.
-- Bổ sung cấu hình SMTP nếu sử dụng thông báo email.
-
-Tên database, cấu hình kết nối, tài khoản demo và các route cụ thể sẽ được tài liệu hóa cùng mã nguồn tương ứng.
-
-## Lộ trình phát triển
-
-- [x] Khởi tạo repository, bộ khung thư mục và tài nguyên logo.
-- [ ] Hoàn thiện Front Controller, router, kết nối PDO, schema và dữ liệu mẫu.
-- [ ] Xây dựng đăng nhập, phân quyền, danh sách tour, bộ lọc và quản trị tour/lịch khởi hành.
-- [ ] Hoàn thiện đặt tour, kiểm soát sức chứa, xử lý đơn và lịch sử booking.
-- [ ] Bổ sung các hạng mục Should Have; lựa chọn Could Have theo tiến độ.
-- [ ] Kiểm thử, chuẩn hóa môi trường và đóng gói bản demo.
-
-Chi tiết công việc và trạng thái phân công được quản lý trong Tracker. Checklist trên phản ánh các hạng mục còn cần tích hợp vào repository.
 
 <a id="tai-lieu"></a>
 
