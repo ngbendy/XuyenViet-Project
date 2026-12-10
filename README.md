@@ -1,6 +1,9 @@
-![XUYENVIET-PROJECT](./XuyenViet-Project/public/images/logo_side.png)
+<div align="center" width="1000" height="100">
+  <img src="public/images/logo/logo_side.png" alt="Logo Xuyên Việt Tourist" width="100%" height="100%" styles="object-fit: cover">
+</div>
 
-<h1 align="center">Xuyên Việt Tourist</h1>
+
+<h1></h1>
 
 <p align="center">
   <strong>Khám phá thiên nhiên và trải nghiệm văn hóa Việt Nam</strong><br>
